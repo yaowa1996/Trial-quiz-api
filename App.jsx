@@ -2,7 +2,7 @@ import { useState, useRef, useCallback } from "react";
 
 // ── CHANGE THIS to your deployed API URL after deployment ────────────────────
 // e.g. "https://pdf-quiz-api.up.railway.app"  or  "https://pdf-quiz-api.onrender.com"
-const API_BASE = "https://YOUR-API-URL-HERE";
+const API_BASE = "https://web-production-39009.up.railway.app";
 
 const STAGES = {
   UPLOAD: "upload",
